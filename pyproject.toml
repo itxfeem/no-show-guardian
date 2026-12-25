@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "no-show-guardian"
+version = "1.0.0"
+description = "Transparent clinic no-show risk scoring, EN/Roman Urdu reminder planning, waitlist backfill and revenue-at-risk reports (stdlib only)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Faheem" }]
+keywords = ["clinic", "appointments", "no-show", "reminders", "automation", "lahore"]
+dependencies = []
+
+[project.scripts]
+no-show-guardian = "no_show_guardian.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
