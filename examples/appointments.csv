@@ -1,0 +1,25 @@
+id,patient_name,phone,service,clinician,start,booked_at,distance_km,prior_no_shows,prior_attended,confirmed,is_first_visit,preferred_channel,fee_pkr,weather_flag,status
+APT-012,Fatima Raza,0300-0000012,Dermatology review,Dr. Sara Malik,2027-01-05T09:30:00+05:00,2026-12-01T05:30:00+05:00,14.0,0,0,True,True,whatsapp,4500.0,fog,scheduled
+APT-019,Shahid Iqbal,0300-0000019,Dermatology review,Dr. Sara Malik,2027-01-05T10:30:00+05:00,2027-01-05T04:30:00+05:00,9.5,3,1,False,False,call,4000.0,clear,scheduled
+APT-009,Noor Tariq,0300-0000009,General consultation,Dr. Sara Malik,2027-01-05T19:00:00+05:00,2027-01-04T09:00:00+05:00,1.2,1,0,True,False,sms,3000.0,fog,scheduled
+APT-001,Ayesha Aslam,0300-0000001,Child health check,Dr. Amina Raza,2027-01-06T09:30:00+05:00,2027-01-05T06:30:00+05:00,1.2,1,0,True,True,whatsapp,2700.0,rain,scheduled
+APT-003,Sana Iqbal,0300-0000003,Physiotherapy session,Dr. Hina Aslam,2027-01-06T09:30:00+05:00,2027-01-06T04:30:00+05:00,1.2,3,1,False,False,whatsapp,3500.0,clear,scheduled
+APT-017,Mahnoor Raza,0300-0000017,Child health check,Dr. Amina Raza,2027-01-06T09:30:00+05:00,2026-12-19T04:30:00+05:00,3.5,1,0,True,True,call,2200.0,fog,scheduled
+APT-010,Ayesha Iqbal,0300-0000010,General consultation,Dr. Sara Malik,2027-01-06T17:30:00+05:00,2026-12-02T07:30:00+05:00,9.5,0,1,False,False,sms,3000.0,fog,scheduled
+APT-013,Talha Tariq,0300-0000013,Dental checkup,Dr. Omar Farooq,2027-01-07T17:30:00+05:00,2026-12-28T15:30:00+05:00,9.5,0,1,False,False,whatsapp,3500.0,clear,scheduled
+APT-020,Fatima Tariq,0300-0000020,Physiotherapy session,Dr. Hina Aslam,2027-01-08T09:00:00+05:00,2026-12-21T04:00:00+05:00,9.5,0,0,True,True,whatsapp,3500.0,rain,scheduled
+APT-021,Sana Khan,0300-0000021,General consultation,Dr. Sara Malik,2027-01-08T13:00:00+05:00,2026-12-29T10:00:00+05:00,14.0,0,4,True,False,sms,2500.0,clear,scheduled
+APT-008,Arslan Butt,0300-0000008,Dental checkup,Dr. Omar Farooq,2027-01-08T17:30:00+05:00,2026-12-21T08:30:00+05:00,6.0,0,2,False,False,whatsapp,3500.0,unknown,scheduled
+APT-024,Ayesha Aslam,0300-0000024,Eye examination,Dr. Bilal Tariq,2027-01-09T17:00:00+05:00,2027-01-08T13:00:00+05:00,3.5,1,0,True,True,sms,2800.0,heat,scheduled
+APT-004,Ali Khan,0300-0000004,Eye examination,Dr. Bilal Tariq,2027-01-09T19:30:00+05:00,2026-12-30T16:30:00+05:00,24.0,0,6,False,False,whatsapp,2800.0,fog,scheduled
+APT-015,Usman Aslam,0300-0000015,General consultation,Dr. Sara Malik,2027-01-10T09:00:00+05:00,2027-01-06T23:00:00+05:00,3.5,3,2,False,False,call,2500.0,fog,scheduled
+APT-022,Zainab Chaudhry,0300-0000022,Child health check,Dr. Amina Raza,2027-01-10T10:30:00+05:00,2027-01-04T08:30:00+05:00,6.0,0,6,True,False,whatsapp,2200.0,rain,scheduled
+APT-007,Omar Raza,0300-0000007,General consultation,Dr. Sara Malik,2027-01-10T13:30:00+05:00,2027-01-10T10:30:00+05:00,24.0,1,4,True,False,call,2500.0,clear,scheduled
+APT-014,Ali Shah,0300-0000014,Dermatology review,Dr. Sara Malik,2027-01-10T13:30:00+05:00,2027-01-10T10:30:00+05:00,1.2,0,0,False,True,whatsapp,4000.0,clear,scheduled
+APT-016,Iqra Butt,0300-0000016,Dermatology review,Dr. Sara Malik,2027-01-11T10:00:00+05:00,2027-01-11T00:00:00+05:00,9.5,1,2,False,False,whatsapp,4500.0,heat,scheduled
+APT-005,Iqra Shah,0300-0000005,General consultation,Dr. Sara Malik,2027-01-11T11:30:00+05:00,2026-12-24T06:30:00+05:00,3.5,1,0,False,False,whatsapp,3000.0,heat,scheduled
+APT-018,Ahmed Malik,0300-0000018,General consultation,Dr. Sara Malik,2027-01-12T19:00:00+05:00,2027-01-12T09:00:00+05:00,3.5,0,4,True,False,call,2500.0,fog,scheduled
+APT-011,Sana Raza,0300-0000011,Dental checkup,Dr. Omar Farooq,2027-01-13T09:30:00+05:00,2026-12-08T23:30:00+05:00,3.5,0,4,False,False,whatsapp,3500.0,clear,scheduled
+APT-002,Hamza Khan,0300-0000002,General consultation,Dr. Sara Malik,2027-01-13T10:30:00+05:00,2027-01-12T03:30:00+05:00,3.5,3,4,True,False,sms,2500.0,clear,scheduled
+APT-023,Iqra Iqbal,0300-0000023,Dental checkup,Dr. Omar Farooq,2027-01-13T11:00:00+05:00,2027-01-10T10:00:00+05:00,3.5,1,0,False,False,whatsapp,3500.0,fog,scheduled
+APT-006,Hamza Aslam,0300-0000006,Dental checkup,Dr. Omar Farooq,2027-01-13T17:00:00+05:00,2027-01-12T10:00:00+05:00,3.5,3,2,True,False,whatsapp,3000.0,fog,scheduled
